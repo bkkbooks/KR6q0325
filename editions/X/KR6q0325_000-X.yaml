@@ -1,0 +1,20 @@
+canonical_identifier: bkk:krp/KR6q0325/x/v1/juan/0
+seq: 0
+front:
+  text: 淨慈仁知客袖月磵和尚語錄示余余與翁別久喜猶見翁因重撫卷而曰龍淵一滴甚於毒藥曼衍四海魚龍鰕蟹莫不喪身失命毒流東湖益見毒波浩渺三十年後支分派別當無際涯後之學者切忌望洋向若至元甲申秋住平江府雙峨比丘覺菴夢真敬序月磵和尚語錄目次卷上序住信州鵝湖仁壽禪寺語錄饒州天寧禪寺語錄饒州薦福禪寺語錄告香普說卷下再住薦福禪寺語錄送行頌題跋小佛事讚自讚跋
+  hash: sha256:346e1a037778aeb5aa798b80049005ef6adaac7eee338066377e28daa4b4f27e
+  markers:
+  - {type: 序, offset: 0, content: No. 1392-A, id: KR6q0325_X_000-mulu-1, level: '1'}
+  - {type: 其他, offset: 102, content: 月磵和尚語錄目次, id: KR6q0325_X_000-mulu-2, level: '1'}
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 月磵禪師語錄
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X70/X70n1392.xml
+    old_id: X70n1392
+hash: sha256:bb0a746ee8b547af1dca050837653c32cedda914b7a2385888e8b7fa3ad85d0d
