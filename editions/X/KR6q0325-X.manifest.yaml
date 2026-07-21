@@ -19,11 +19,11 @@ metadata:
     short: X
 assets:
   parts:
-  - {seq: 0, filename: KR6q0325_000-X.yaml, hash: 'sha256:bb0a746ee8b547af1dca050837653c32cedda914b7a2385888e8b7fa3ad85d0d'}
+  - {seq: 0, filename: KR6q0325_000-X.yaml, hash: 'sha256:b6e6cfe0f620c43c3884eed57d2b37b664388f5bb3fbab8149538eef87e02a32'}
   - {seq: 1, filename: KR6q0325_001-X.yaml, hash: 'sha256:3aa7c29db2a83f7bb921695cae419851ce78c3936d9fdc789b89eed03b6270f0'}
   - {seq: 2, filename: KR6q0325_002-X.yaml, hash: 'sha256:633b97aee67d2c8c2f21f8dc0ac5eb0856d97cfe430969b24517e976dcbcc80c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0325_000-X.markers.yaml, hash: 'sha256:d36db7c9988e97d771345eeaaa4ff43c51c0eada67871bc1ba934240db0ae02a'}
+  - {seq: 0, role: markers, filename: assets/KR6q0325_000-X.markers.yaml, hash: 'sha256:8df26bdb2e2a15d86e59c4a48c9d76e2672a85b0846ca287df243f2376079fa4'}
   - {seq: 1, role: markers, filename: assets/KR6q0325_001-X.markers.yaml, hash: 'sha256:15fb3570dfe1754afa534594bbd9312615252dac228b728012254d46af9b94ab'}
   - {seq: 2, role: markers, filename: assets/KR6q0325_002-X.markers.yaml, hash: 'sha256:5866d74d00ecf397706cca3c2afbcbd4395e638af7509fbcfd18add379b4cedf'}
 table_of_contents:
@@ -31,7 +31,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0325_X_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: No. 1392-A
@@ -41,7 +41,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0325_X_000-mulu-2
     span:
-    - front
+    - body
     - 102
     - 102
   label: 月磵和尚語錄目次
@@ -1887,4 +1887,4 @@ table_of_contents:
   label: No. 1392-B
   type: mulu
   level: 1
-hash: sha256:5e41dbb5f7a56560cc43f4df7b9263591174ef8e2d8ad3569705cc3363068130
+hash: sha256:ac928555e85ea3ee2386ac2147b4fb552ca2a4d83040e5af8664b186d3257d85
